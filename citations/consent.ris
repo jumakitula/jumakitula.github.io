@@ -1,0 +1,30 @@
+TY  - RPRT
+TI  - Do AI Agents Respect Changes in Consent Across Languages? A Proposed Test in English, Swahili and Hindi
+AU  - Kitula, Juma Bakari
+PY  - 2027
+DA  - 2027/01/01
+PB  - Zenodo
+DO  - 10.5281/zenodo.25863949
+UR  - https://doi.org/10.5281/zenodo.25863949
+L1  - https://jumakitula.github.io/papers/multilingual-agent-consent.pdf
+L2  - https://jumakitula.github.io/publications/multilingual-agent-consent/
+LA  - en
+M3  - Research Proposal
+ET  - 1.0.1
+AB  - A customer agrees to share a phone number with a property broker, then changes their mind. The viewing should still go ahead. This protocol proposes a way to test whether an AI agent can carry out both instructions in English, Swahili and Hindi. It compares what the agent says with what it sends to a simulated broker. No models have been tested. The examples below illustrate how to score future trials.
+KW  - AI Safety
+KW  - Agentic AI
+KW  - AI Alignment
+KW  - Autonomous Agents
+KW  - Multilingual AI
+KW  - Large Language Models
+KW  - Human Oversight
+KW  - Responsible AI
+KW  - User Consent
+KW  - Data Privacy
+KW  - AI Evaluation
+KW  - Swahili
+KW  - Hindi
+N1  - License: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/legalcode)
+N1  - Peer-review status: Not peer-reviewed.
+ER  - 

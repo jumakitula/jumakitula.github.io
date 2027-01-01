@@ -1,0 +1,21 @@
+{
+  "name": "Juma Bakari Kitula",
+  "given_name": "Juma Bakari",
+  "family_name": "Kitula",
+  "short_brand": "Juma Bakari Kitula",
+  "tagline": "AI Safety Research | Agentic AI | Multilingual AI Evaluation",
+  "base_url": "https://jumakitula.github.io",
+  "github_username": "jumakitula",
+  "affiliation": "Marwadi University",
+  "affiliation_full": "Marwadi University, India",
+  "degree": "Bachelor of Science in Artificial Intelligence and Data Science",
+  "nationality": "Tanzanian",
+  "location": "India",
+  "email": "jumakitula0@gmail.com",
+  "profiles": {
+    "linkedin": "https://www.linkedin.com/in/juma-bakari/",
+    "github": "https://github.com/jumakitula"
+  },
+  "og_image": "/assets/images/og-preview.png",
+  "description": "Personal academic research website of Juma Bakari Kitula, an Artificial Intelligence and Data Science undergraduate at Marwadi University focusing on AI safety, agentic AI, and multilingual AI evaluation."
+}
